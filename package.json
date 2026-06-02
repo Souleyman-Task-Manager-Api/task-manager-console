@@ -1,0 +1,15 @@
+{
+  "name": "task-manager-console",
+  "version": "1.0.0",
+  "description": "Gestionnaire de tâches en console avec TypeScript",
+  "main": "build/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/main.js",
+    "dev": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
